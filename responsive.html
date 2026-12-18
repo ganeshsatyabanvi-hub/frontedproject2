@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: rgb(133, 182, 182);
+            margin: 0px;
+            font-family: Arial, Helvetica, sans-serif;
+
+
+        }
+        header{
+            background-color: blueviolet;
+            text-align: center;
+            padding: 20px;
+
+        }
+        nav{
+            background-color: black;
+            text-align: center;
+            padding: 15px;
+        }
+        nav a{
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+        .container{
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 30px;
+            margin: 10px;
+        }
+        .card{
+            background-color: white;
+            border-radius: 20px;
+            text-align: center;
+        }
+        img{
+            border-radius: 30px;
+        }
+        @media(min-width: 900px){
+            .container{
+                background-color: orange;
+                grid-template-columns: 1fr 1fr 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to CSS Class</h1>
+        <p>We have completed responsive design using for mobile, tablet and deskop</p>
+        
+    </header>
+    <nav>
+        <a href="">Home</a>
+        <a href="">About</a>
+        <a href="">Services</a>
+        <a href="">Contacts</a>
+    </nav>
+    <main>
+        <div class="container">
+            <div class="card">
+            <div><img src="https://picsum.photos/200/300/?blur=2">
+                <h3>Blur</h3>
+                <p>Get a blurred image by appending ?blur to the end of the url.</p>
+            </div>
+            <div> 
+                <img src="https://picsum.photos/200/300?grayscale" alt="">
+                <h3>Grayscale</h3>
+                <p>Get a grayscale image by appending ?grayscale to the end of the url.</p>
+                
+            </div>
+            <div>
+                    <img src="https://picsum.photos/seed/picsum/200/300" alt="">
+                    <h3>Static Random Image</h3>
+                    <p>Get the same random image every time based on a seed, by adding</p>
+            </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
